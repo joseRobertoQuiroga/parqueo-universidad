@@ -1,0 +1,6 @@
+easyocr>=1.7.0
+opencv-python>=4.9.0
+RPi.GPIO>=0.7.0
+requests>=2.31.0
+pyserial>=3.5
+websocket-client>=1.6.0
